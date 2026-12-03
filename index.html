@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AR Dinosaur Learning World</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+</head>
+<body>
+  <header class="main-header">
+    <h1>AR Dinosaur Learning World</h1>
+    <p>Explore Prehistoric Dinosaurs in 3D and Augmented Reality</p>
+  </header>
+  <main class="container">
+    <section class="welcome-section">
+      <h2>Welcome to the Dinosaur World</h2>
+      <p>Discover six prehistoric dinosaurs. Select a dinosaur, rotate its realistic 3D model, zoom in and learn interesting facts.</p>
+    </section>
+    <section class="dinosaur-section">
+      <h2>Explore the Dinosaurs</h2>
+      <div class="dinosaur-grid" id="dinosaurGrid">
+        <p>Loading dinosaurs from the Java backend...</p>
+      </div>
+    </section>
+    <section class="details-section" id="detailsSection" hidden>
+      <h2 id="dinosaurName"></h2>
+      <p class="viewer-instruction">Drag to rotate. Use your mouse wheel to zoom.</p>
+      <model-viewer id="dinosaurViewer" src="" alt="Realistic dinosaur 3D model"
+        camera-controls auto-rotate auto-rotate-delay="1000"
+        rotation-per-second="20deg" shadow-intensity="1"
+        exposure="1" environment-image="neutral"></model-viewer>
+      <div class="dinosaur-information">
+        <h3>Dinosaur Information</h3>
+        <p><strong>Food:</strong> <span id="food"></span></p>
+        <p><strong>Habitat:</strong> <span id="habitat"></span></p>
+        <p><strong>Period:</strong> <span id="period"></span></p>
+        <p><strong>Approximate Length:</strong> <span id="length"></span></p>
+        <p><strong>Special Feature:</strong> <span id="feature"></span></p>
+      </div>
+      <div class="action-buttons">
+        <button id="viewARButton">View in AR Camera</button>
+        <button id="backButton" class="secondary-button">Back to Dinosaurs</button>
+      </div>
+    </section>
+  </main>
+  <footer><p>AR Dinosaur Learning World | Educational Project</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
